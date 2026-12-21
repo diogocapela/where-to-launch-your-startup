@@ -1576,4 +1576,5 @@ I'll review suggestions and add accepted platforms to the relevant category in t
 
 | Platform | Category | Description | Submission cost |
 | --- | --- | --- | --- |
+| [CodeTrendy](https://codetrendy.com/) | Startup directories | Directory where builders list and discover new startups, dev tools and online products. | Free + paid |
 |  |  |  |  |
