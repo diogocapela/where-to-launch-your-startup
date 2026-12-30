@@ -1576,4 +1576,4 @@ I'll review suggestions and add accepted platforms to the relevant category in t
 
 | Platform | Category | Description | Submission cost |
 | --- | --- | --- | --- |
-|  |  |  |  |
+| [Altworthy](https://altworthy.com/) | Software directories | Compare alternatives to Big Tech apps by ownership, price and license. | Free + paid |
