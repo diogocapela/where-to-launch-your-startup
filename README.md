@@ -1576,4 +1576,4 @@ I'll review suggestions and add accepted platforms to the relevant category in t
 
 | Platform | Category | Description | Submission cost |
 | --- | --- | --- | --- |
-|  |  |  |  |
+| [Rocket Sloth Launch](https://rocketsloth.ai/launch) | Launch platforms | Directory for public web apps, games and tools built with AI coding assistants. Each submission gets an automated review. | Free |
